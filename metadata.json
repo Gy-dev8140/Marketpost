@@ -1,0 +1,6 @@
+{
+  "name": "ASSIGAME",
+  "description": "P2P Marketplace & Inventory Manager inspired by Vinted, featuring custom Merchant Dashboards, live stock controls, Admin transaction panels, and integrated messaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

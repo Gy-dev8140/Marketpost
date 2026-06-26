@@ -1,0 +1,183 @@
+{
+  "users": [
+    {
+      "id": "usr_admin",
+      "email": "admin@assigame.com",
+      "role": "admin",
+      "avatar": "",
+      "bio": "Administrateur principal d'ASSIGAME. Modérateur et gestionnaire des flux financiers.",
+      "createdAt": "2026-06-26T17:53:39.587Z"
+    },
+    {
+      "id": "usr_retro",
+      "email": "retro_shop@assigame.com",
+      "role": "merchant",
+      "shopName": "Retro Gaming Club",
+      "avatar": "https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=150",
+      "bio": "Spécialiste de la Game Boy, Super Nintendo et du retrogaming des années 90-2000.",
+      "createdAt": "2026-06-26T17:53:39.589Z"
+    },
+    {
+      "id": "usr_geek",
+      "email": "geek_store@assigame.com",
+      "role": "merchant",
+      "shopName": "Geek & Co",
+      "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150",
+      "bio": "Figurines officielles, goodies, mangas et t-shirts pour passionnés de pop culture.",
+      "createdAt": "2026-06-26T17:53:39.589Z"
+    },
+    {
+      "id": "usr_lucas",
+      "email": "buyer_lucas@gmail.com",
+      "role": "visitor",
+      "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150",
+      "bio": "Passionné de RPG japonais et de jeux de cartes stratégiques.",
+      "createdAt": "2026-06-26T17:53:39.589Z"
+    },
+    {
+      "id": "usr_emma",
+      "email": "buyer_emma@gmail.com",
+      "role": "visitor",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "bio": "Chasseuse de trésors vintage et gameuse casual sur Switch.",
+      "createdAt": "2026-06-26T17:53:39.589Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_1",
+      "merchantId": "usr_retro",
+      "merchantName": "Retro Gaming Club",
+      "title": "Zelda: Tears of the Kingdom (Switch)",
+      "description": "Jeu en excellent état. Boîte d'origine complète en français. Un chef d'œuvre que je revends après l'avoir terminé à 100% !",
+      "price": 30000,
+      "category": "Jeux Vidéo",
+      "stock": 3,
+      "imageUrl": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=600",
+      "createdAt": "2026-06-24T17:53:39.589Z"
+    },
+    {
+      "id": "prod_2",
+      "merchantId": "usr_retro",
+      "merchantName": "Retro Gaming Club",
+      "title": "Console Game Boy Color (Lime Green)",
+      "description": "Console d'origine en parfait état de marche. Écran sans rayures profondes, haut-parleur puissant, cache pile d'origine présent.",
+      "price": 60000,
+      "category": "Consoles & Accessoires",
+      "stock": 1,
+      "imageUrl": "https://images.unsplash.com/photo-1531525645387-7f14be1bdbbd?w=600",
+      "createdAt": "2026-06-23T17:53:39.589Z"
+    },
+    {
+      "id": "prod_3",
+      "merchantId": "usr_geek",
+      "merchantName": "Geek & Co",
+      "title": "Sweat-shirt Vintage PlayStation logo 1994",
+      "description": "Sweat à capuche officiel de couleur gris chiné avec logo PS1 brodé sur le torse. Taille M, matière très douce et épaisse.",
+      "price": 20000,
+      "category": "Vêtements Geek",
+      "stock": 8,
+      "imageUrl": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=600",
+      "createdAt": "2026-06-25T17:53:39.589Z"
+    },
+    {
+      "id": "prod_4",
+      "merchantId": "usr_geek",
+      "merchantName": "Geek & Co",
+      "title": "Figurine Nendoroid Link - Breath of the Wild",
+      "description": "Figurine articulée de marque Good Smile Company. Neuve, boîte scellée avec tous les accessoires (arc, flèche archéonique, tablette Sheikah).",
+      "price": 35000,
+      "category": "Figurines & Goodies",
+      "stock": 5,
+      "imageUrl": "https://images.unsplash.com/photo-1608889174633-832235ed94d6?w=600",
+      "createdAt": "2026-06-26T05:53:39.589Z"
+    },
+    {
+      "id": "prod_5",
+      "merchantId": "usr_geek",
+      "merchantName": "Geek & Co",
+      "title": "L'Île Interdite - Jeu de société coopératif",
+      "description": "Excellent jeu coopératif pour toute la famille. Matériel de très bonne qualité, boîte métal d'origine. Complet et en parfait état.",
+      "price": 12000,
+      "category": "Jeux de Société",
+      "stock": 12,
+      "imageUrl": "https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?w=600",
+      "createdAt": "2026-06-22T17:53:39.589Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_1",
+      "productId": "prod_1",
+      "productTitle": "Zelda: Tears of the Kingdom (Switch)",
+      "productPrice": 30000,
+      "productImageUrl": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=600",
+      "buyerId": "usr_lucas",
+      "buyerEmail": "buyer_lucas@gmail.com",
+      "merchantId": "usr_retro",
+      "merchantName": "Retro Gaming Club",
+      "quantity": 1,
+      "totalAmount": 30000,
+      "status": "completed",
+      "paymentMethod": "Carte Bancaire",
+      "createdAt": "2026-06-25T17:53:39.589Z"
+    },
+    {
+      "id": "ord_2",
+      "productId": "prod_3",
+      "productTitle": "Sweat-shirt Vintage PlayStation logo 1994",
+      "productPrice": 20000,
+      "productImageUrl": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=600",
+      "buyerId": "usr_emma",
+      "buyerEmail": "buyer_emma@gmail.com",
+      "merchantId": "usr_geek",
+      "merchantName": "Geek & Co",
+      "quantity": 2,
+      "totalAmount": 40000,
+      "status": "shipped",
+      "paymentMethod": "PayPal",
+      "createdAt": "2026-06-26T11:53:39.589Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_1",
+      "senderId": "usr_lucas",
+      "senderEmail": "buyer_lucas@gmail.com",
+      "senderRole": "visitor",
+      "receiverId": "usr_retro",
+      "receiverEmail": "retro_shop@assigame.com",
+      "receiverRole": "merchant",
+      "productId": "prod_1",
+      "productTitle": "Zelda: Tears of the Kingdom (Switch)",
+      "content": "Bonjour, le jeu est-il toujours disponible ? Je peux l'acheter dès aujourd'hui.",
+      "createdAt": "2026-06-25T16:53:39.589Z"
+    },
+    {
+      "id": "msg_2",
+      "senderId": "usr_retro",
+      "senderEmail": "retro_shop@assigame.com",
+      "senderRole": "merchant",
+      "receiverId": "usr_lucas",
+      "receiverEmail": "buyer_lucas@gmail.com",
+      "receiverRole": "visitor",
+      "productId": "prod_1",
+      "productTitle": "Zelda: Tears of the Kingdom (Switch)",
+      "content": "Bonjour Lucas ! Oui, le jeu est toujours en stock. Je peux vous l'expédier dès demain matin.",
+      "createdAt": "2026-06-25T17:05:39.589Z"
+    },
+    {
+      "id": "msg_3",
+      "senderId": "usr_lucas",
+      "senderEmail": "buyer_lucas@gmail.com",
+      "senderRole": "visitor",
+      "receiverId": "usr_retro",
+      "receiverEmail": "retro_shop@assigame.com",
+      "receiverRole": "merchant",
+      "productId": "prod_1",
+      "productTitle": "Zelda: Tears of the Kingdom (Switch)",
+      "content": "Super ! Je viens de valider la commande. Merci beaucoup !",
+      "createdAt": "2026-06-25T17:53:39.590Z"
+    }
+  ]
+}

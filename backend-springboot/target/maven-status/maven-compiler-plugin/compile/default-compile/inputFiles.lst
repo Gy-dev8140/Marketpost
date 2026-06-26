@@ -1,0 +1,14 @@
+E:\COLLA_SATGE\assigamecher\backend-springboot\src\main\java\com\assigame\backend\BackendApplication.java
+E:\COLLA_SATGE\assigamecher\backend-springboot\src\main\java\com\assigame\backend\controller\AuthController.java
+E:\COLLA_SATGE\assigamecher\backend-springboot\src\main\java\com\assigame\backend\controller\MessageController.java
+E:\COLLA_SATGE\assigamecher\backend-springboot\src\main\java\com\assigame\backend\controller\OrderController.java
+E:\COLLA_SATGE\assigamecher\backend-springboot\src\main\java\com\assigame\backend\controller\ProductController.java
+E:\COLLA_SATGE\assigamecher\backend-springboot\src\main\java\com\assigame\backend\controller\UserController.java
+E:\COLLA_SATGE\assigamecher\backend-springboot\src\main\java\com\assigame\backend\model\Message.java
+E:\COLLA_SATGE\assigamecher\backend-springboot\src\main\java\com\assigame\backend\model\Order.java
+E:\COLLA_SATGE\assigamecher\backend-springboot\src\main\java\com\assigame\backend\model\Product.java
+E:\COLLA_SATGE\assigamecher\backend-springboot\src\main\java\com\assigame\backend\model\User.java
+E:\COLLA_SATGE\assigamecher\backend-springboot\src\main\java\com\assigame\backend\repository\MessageRepository.java
+E:\COLLA_SATGE\assigamecher\backend-springboot\src\main\java\com\assigame\backend\repository\OrderRepository.java
+E:\COLLA_SATGE\assigamecher\backend-springboot\src\main\java\com\assigame\backend\repository\ProductRepository.java
+E:\COLLA_SATGE\assigamecher\backend-springboot\src\main\java\com\assigame\backend\repository\UserRepository.java
